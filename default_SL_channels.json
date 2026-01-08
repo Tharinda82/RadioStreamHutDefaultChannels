@@ -1,0 +1,179 @@
+{
+  "channels": [
+    {
+      "id": "e22c8689-386d-40d5-b33f-94e59de1121b",
+      "name": "Siyatha FM",
+      "streamUrl": "https://dc02.onlineradio.voaplus.com/siyathafm",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/SwPjkaqScHzXRen-GscHf0ql7mbphhxxYLiQ710_Ay_kSLkSjefe6Ud1iyTnXlc5c4aoD5azDA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "3e0f4da3-7e03-45eb-89fd-9e76161f2f55",
+      "name": "Y FM",
+      "streamUrl": "https://mbc.thestreamtech.com:7032/index.html?sid=1",
+      "iconPath": null,
+      "iconUrl": "https://listenonlineradio.com/wp-content/uploads/2019/03/y-fm-logo.jpg"
+    },
+    {
+      "id": "077eba92-332c-4334-998c-201f771d8456",
+      "name": "Rasa FM",
+      "streamUrl": "https://sonic01.instainternet.com/8084/stream",
+      "iconPath": null,
+      "iconUrl": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDwxLe73wsMCxIOU3RhdGlvblByb2ZpbGUYgIDwxp_qqwgMogEEemVubw/image/?u=1765044533000"
+    },
+    {
+      "id": "61c51950-000b-47db-946b-278c8ffb0808",
+      "name": "Shaa FM",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://liveradios.in/wp-content/uploads/shaafm1.jpg"
+    },
+    {
+      "id": "2ce4f8c8-d800-4173-94e3-493e7051a7cc",
+      "name": "Ran FM",
+      "streamUrl": "http://207.148.74.192:7860/ran.mp3",
+      "iconPath": null,
+      "iconUrl": "https://lh6.googleusercontent.com/proxy/6CsY9z2n_CdohnbsT3XGoxm5oBtH0vFkq3Te2Z82xFnNcmmqCaaVAt6_WjdO8-Y-83Msyc73eA"
+    },
+    {
+      "id": "demo-1",
+      "name": "Swadeseeya Sewaya",
+      "streamUrl": "http://220.247.227.6:8000/Snsstream",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/ytc/AIdro_n3GZ-HnO1cmadhBqH47KIAOY4H4vPVUwLdVPRQ7mDs_A=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "19e01c91-7a37-4ad6-a360-407d43754f84",
+      "name": "Sirasa FM",
+      "streamUrl": "https://mbc.thestreamtech.com:8087/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5tKKLhKQz-fmeLZVQSA9PtFJeGJ9u8p0ItQ&s"
+    },
+    {
+      "id": "88250407-82eb-4231-9f8f-6cc0f1859c61",
+      "name": "Hiru FM",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/MF8x_rMfnNPmv8ySRYmMjLpT9KOzkqIqypI4sU3jlYpe0MF8mFvPzgkv_pw2gbfADTn9vzAqRGo=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "c9423355-4238-489e-b059-388b036a6dab",
+      "name": "Lakhanda FM",
+      "streamUrl": "https://cp12.serverse.com/proxy/itnfm?mp=/stream",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/cZGa9986DPo60GJtWi4jgo4wn7k0eVURXiTQY9yD8AH6RMR9eT2kaUTBseF0CRi_YDV6T8Gr=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "d558ae4b-2e8d-450e-8d9c-a16bf77ff8e4",
+      "name": "Sun FM",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/sunfmgarden/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/GNf8UO7tWslZuLvq4FdYkgY8pA-kBTWZ3_AwUPj1tIuYGtvNrQd0aJZMbmYBbAcqUEISWBES6g=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "06466a21-e97c-44fe-9095-84f23f012fc1",
+      "name": "Real FM",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/realfm",
+      "iconPath": null,
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBol5AzLu4fK9tmJHmI86onvTlN2UFFvnpWA&s"
+    },
+    {
+      "id": "5fd36cfd-0881-41a8-8685-527d2d20d791",
+      "name": "Sooriyan FM",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://play-lh.googleusercontent.com/EgAO0As27QBAOCectL-VfjzxfCyZwpehmuuZbuzn0-VV0eVVZVt360GjOeyc8YwKzA"
+    },
+    {
+      "id": "a4936cb8-7364-4bff-afee-ce94a35a4f2b",
+      "name": "Lite FM",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/lite878",
+      "iconPath": null,
+      "iconUrl": "https://onlineradiofm.in/assets/image/radio/180/lite878.png"
+    },
+    {
+      "id": "8cb982d0-8ed8-4e62-bbe0-10f2b9911d67",
+      "name": "Krushi Radio",
+      "streamUrl": "https://radioserver.krushiradio.lk:8000/radio.mp3",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/tm3rYUfw8b705BG169Ax31ZQH2DNPGHlXUxDcRGKHRedtuxmfW0TYnIDz6YAyyostYa9xqYkCow=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "b98b5eeb-825f-4583-a8ee-807a10de943e",
+      "name": "Rhythm FM",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/rhythmfm",
+      "iconPath": null,
+      "iconUrl": "https://play-lh.googleusercontent.com/Ij3JHCN6M-SADNtJbIjqjmxDqvhfYX_bpV-z-ovrmkulwsEaYxyVceV-w-VRDnJIHecEagClIw6OSY1_-H7_IQ=w240-h480-rw"
+    },
+    {
+      "id": "23720358-a656-4e94-89d2-a6e28f7b2066",
+      "name": "Gold FM",
+      "streamUrl": "https://radio.lotustechnologieslk.net:8000/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://play-lh.googleusercontent.com/ZFSDtAJIHHIVrzqpTYf4d9bfvyk-9AoytuW8VRM89yGy3rrbFbbc9_9SbidQUu65UBU"
+    },
+    {
+      "id": "6c412eb6-cb57-43f0-9c2c-9274eaffef62",
+      "name": "Kiss FM",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/kissfm",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/7BJp5JqB6QD8t5qnV2e9jZncg_wPrFg4jfdhJ6QDgpeT3-wdmI_dH_uvu_OxWvlesc68DyRU0w=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "2295cbf5-7439-4df9-97c4-80a6ddc48b08",
+      "name": "V FM",
+      "streamUrl": "https://dc1.serverse.com/proxy/fmlanka/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://www.vfm.lk/assets/radio.gif"
+    },
+    {
+      "id": "de727613-a1c2-41c9-87fc-bcb5ac882e8b",
+      "name": "Shraddha FM",
+      "streamUrl": "https://cp11.serverse.com/proxy/kqxjpewq?mp=/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://listenonlineradio.com/wp-content/uploads/2019/03/shraddha-radio-logo.jpg"
+    },
+    {
+      "id": "ce8a2714-0668-4ba0-b317-d5fb6c41bc34",
+      "name": "Fox FM",
+      "streamUrl": "https://cp11.serverse.com/proxy/foxfm/stream/;stream.mp3",
+      "iconPath": null,
+      "iconUrl": "https://listenonlineradio.com/wp-content/uploads/Fox-FM-lk.jpg"
+    },
+    {
+      "id": "e3b6dac5-0d5b-4566-816d-3b7ad9cca0c9",
+      "name": "City FM",
+      "streamUrl": "https://stream-178.zeno.fm/53g2h8033d0uv",
+      "iconPath": null,
+      "iconUrl": "https://static.tuneyou.com/images/logos/500_500/57/5857/SLBCCityFM89.6.png"
+    },
+    {
+      "id": "20b81634-7487-4409-a0ef-8bcd8c0b44d9",
+      "name": "Bathusha Radio",
+      "streamUrl": "https://eu10.fastcast4u.com:14550/stream",
+      "iconPath": null,
+      "iconUrl": "https://radiosindia.com/images/bathusharadio.jpg"
+    },
+    {
+      "id": "e9d3c611-077c-468d-88af-dc4a99b0d03b",
+      "name": "Rangiri",
+      "streamUrl": "https://rangiri.radioca.st/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwIvTdumqHJA0HAq-pYqiz5vv_adlow69BtQ&s"
+    },
+    {
+      "id": "7a47e047-67d4-46cd-a28b-c40da8d020ac",
+      "name": "Vasantham",
+      "streamUrl": "https://cp12.serverse.com/proxy/vasanthamfm/stream/1/",
+      "iconPath": null,
+      "iconUrl": "https://play-lh.googleusercontent.com/FmVPitICz1pjZbehpaG2LQhbQqIgn5vPcnJANrayU3V06sz3ocXAAZ86hRBTISwnhuk3"
+    },
+    {
+      "id": "fac9f951-6fdc-4593-ac0b-eab60afc7d17",
+      "name": "Sitha FM",
+      "streamUrl": "https://shaincast.caster.fm:48148/listen.mp3",
+      "iconPath": null,
+      "iconUrl": "https://yt3.googleusercontent.com/ACcI6R_8xDlStpDzaqhl9pP482PGT8mZp7u41aeHNRbLXvBKvWWwB3EH7uh1jkibQaPn3wlySzs=s900-c-k-c0x00ffffff-no-rj"
+    }
+  ]
+}
